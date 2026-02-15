@@ -1,0 +1,2 @@
+if (tudo_certo > 10):
+	var give_away = tudo_certo
